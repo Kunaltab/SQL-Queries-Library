@@ -1,0 +1,6 @@
+ question 1- Identify the first 3 subscription tiers in alphabetical order. Don't forget to remove duplicate values. This query will help us understand what values are in the tier_name column.
+
+question 2- Determine how many customers canceled their subscriptions in August 2024 for tiers labeled 'Basic' or 'Premium'. This query is used to evaluate cancellation trends for these specific subscription levels.
+
+question 3- Find the subscription tier with the highest number of cancellations during Quarter 3 2024 (July 2024 through September 2024). This query will guide retention strategies by identifying the tier with the most significant dropout case.
+
